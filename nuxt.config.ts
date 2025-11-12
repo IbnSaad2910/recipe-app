@@ -5,12 +5,15 @@ export default defineNuxtConfig({
   modules: [
     "@nuxtjs/tailwindcss",
     "@nuxtjs/google-fonts",
-    "nuxt-icons",
     "@nuxt/image",
+    "@nuxt/icon",
   ],
   googleFonts: {
     families: {
       Montserrat: true,
     },
+  },
+  image: {
+    domains: ["https://cdn.dummyjson.com"],
   },
 });

@@ -5,7 +5,7 @@
         <NuxtImg
           width="56px"
           src="/icon-green.png"
-          densities="1x"
+          densities="x1"
           format="webp"
           alt=""
         />
