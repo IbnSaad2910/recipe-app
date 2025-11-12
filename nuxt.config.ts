@@ -8,4 +8,9 @@ export default defineNuxtConfig({
     "nuxt-icons",
     "@nuxt/image",
   ],
+  googleFonts: {
+    families: {
+      Montserrat: true,
+    },
+  },
 });
